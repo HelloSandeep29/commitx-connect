@@ -1,0 +1,10 @@
+{
+  "name": "commitx-connect",
+  "version": "1.0.0",
+  "description": "Use your own Claude Code or Codex on CommitX projects",
+  "bin": { "commitx-connect": "bin/commitx-connect.js" },
+  "files": ["bin/"],
+  "license": "MIT",
+  "repository": "github:HelloSandeep29/commitx-connect",
+  "engines": { "node": ">=18" }
+}
